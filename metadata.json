@@ -1,0 +1,5 @@
+{
+  "name": "Godot Android Asset Generator",
+  "description": "A client-side tool to automatically resize and crop images for Godot 4.x Android export configurations, including mipmap icons, adaptive foregrounds, and splash screens.",
+  "requestFramePermissions": []
+}
